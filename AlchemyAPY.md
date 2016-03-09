@@ -62,7 +62,7 @@ Para este analisis utlitise los siguiente:
         print "Sentiment: ", response["docSentiment"]["type"]
 
 
-Y como resultado luego de analizar toda la informacion ingresada por mi obtube
+Y como resultado luego de analizar toda la informacion ingresada, obtuve
 
 	Sentiment:  positive
 	Sentiment:  negative
