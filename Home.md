@@ -1,1 +1,1 @@
-Welcome to the Watson wiki!
+Trabajar con este equipo me estresa, su lentitud me transtorna
