@@ -25,11 +25,20 @@ Esto se enfoca en el leguage de programacion a ser usado. Para cada tipo de leng
 
 http://www.alchemyapi.com/developers/sdks
 
+## Uso
+
 Una ves que hayamos adquirido el SDK. Generalmente es un proyecto el cual genera una DLL, o una clase que contiene un conjuntos de metodos. Para ejecutar la clase o compilar la DLL es nesesario de la Key, la cual debera ser pegada en el archivo **api_key.txt**. Luego de esto de ejecutar la clase o compilarla se puede usar los metodos que esta contiene.
 
 En el siguiente link esta un ejemplo y los pasos para su uso. http://www.alchemyapi.com/developers/getting-started-guide/using-alchemyapi-with-python
 
 Para su uso en el caso de Python utilise la terminal en el ubunto 14.4 con resultados exitosos.
+
+Ademas para ejecutar un proyecto implementado por nuestra parte es nesesario copiar dos archivos en nuestro proyecto, en mi caso  fueron:
+
+ 1. alchemyapi.py 
+ 1. api_key.txt
+
+Estos archivos deben estar en el mismo directorio que estan las clases de nuestro proyecto
 
 ## Resultados.
 
