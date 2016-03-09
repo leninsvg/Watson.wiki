@@ -6,7 +6,7 @@ Esta API facilita el análisis de contenido en páginas web accesibles desde Int
 
 # Instalacion
 
-Para la instalacion se necesitan varios requisitos en los cuales nesesitamos:
+Para la instalacion se necesitan varios requisitos:
 
  1. Key
  1. SDK
