@@ -1,13 +1,13 @@
 Esta Api permite traducir un texto de una idioma a otro idioma. Para ser usado como un Nodo.js es nesesario:
 
- 1. Adquirir el servio desde el siguiente link
- https://console.ng.bluemix.net/catalog/services/language-translation/
+Adquirir el servio desde el siguiente link
+https://console.ng.bluemix.net/catalog/services/language-translation/
 
 Una ves que se tiene el servicio es necesario averiguar la credencial que nos asigno. Para eso accedemos al panel de control de blumix por medio del siguiente link
 
 https://console.ng.bluemix.net/?direct=classic/#/resources/orgGuid=a822728d-31f0-41bc-88aa-fda0e2bb67b2&spaceGuid=87b369bd-e406-4c98-b443-057d3907699e
 
- 1. Una vez que estemos ahi nos dirigimos a la pestana de servicios > "Nuestro servicio de Transalation" >Credenciales de Servicio. En mi caso tengo la siguiente credencial
+Una vez que estemos ahi nos dirigimos a la pestana de servicios > "Nuestro servicio de Transalation" >Credenciales de Servicio. En mi caso tengo la siguiente credencial
 
 	{
 	  "credentials": {
@@ -17,7 +17,7 @@ https://console.ng.bluemix.net/?direct=classic/#/resources/orgGuid=a822728d-31f0
 	  }
 	}
 
- 1. Con la credencial se puede utilizar el servicio de traduccion. Para esto ocupare un nodo js el cual tendra la siguiente estructura.
+Con la credencial se puede utilizar el servicio de traduccion. Para esto ocupare un nodo js el cual tendra la siguiente estructura.
 
 	var watson = require('watson-developer-cloud');
 	var language_translation = watson.language_translation({
@@ -36,7 +36,7 @@ https://console.ng.bluemix.net/?direct=classic/#/resources/orgGuid=a822728d-31f0
 			console.log(translation);
 	});
 
- 1. Para que corra este programa necesitaremos importar una librería de IBM. **watson-developer-cloud**
+Para que corra este programa necesitaremos importar una librería de IBM. **watson-developer-cloud**
 
 Para mayor informcacion les dejo el siguiente link:
 https://console.ng.bluemix.net/docs/services/WatsonLanguageTranslation/index.html#gettingstarted
