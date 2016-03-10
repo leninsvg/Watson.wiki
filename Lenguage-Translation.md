@@ -36,6 +36,29 @@ Con la credencial se puede utilizar el servicio de traduccion. Para esto ocupare
 			console.log(translation);
 	});
 
+Las credenciales que tengamos asignadas ingresamos en:
+
+    username: '52db13e1-04ef-4941-b067-6bc9819330cf',
+    password: '20yf3vj72wPw',
+
+Definicion del leguage
+
+Por medio de la siguiente función se define el lenguaje de entrada y salida.
+      language_translation.translate({
+		text: 'hello am lenin and like to play in the summer',
+		source: 'en',
+		target: 'es'
+	}, 
+Finalmente para correr tenemos esta función que imprime en consola el resultado.
+
+     function (err, translation) {
+		if (err)
+			console.log(err)
+		else
+			console.log(translation);
+	});
+
+
 Para que corra este programa necesitaremos importar una librería de IBM. **watson-developer-cloud**
 
 Para mayor informcacion les dejo el siguiente link:
