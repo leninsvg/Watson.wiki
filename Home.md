@@ -1,4 +1,4 @@
-Watson proporciona servicios adaptables, interactivos y contextuales. Estos servicios proporcionan respuestas basándose  de la información que han adquirido con el tiempo.
+Watson proporciona servicios adaptables, interactivos y contextuales. Estos servicios proporcionan respuestas basadas en la información que han adquirido con el tiempo.
 
 Trabajar con este equipo me estresa, su lentitud me transtorna
 
