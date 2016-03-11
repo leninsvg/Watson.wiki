@@ -6,8 +6,8 @@ Esta Api permite extraer palabras claves de un texto. La principal información 
 
 **Salida**
 
-John Smith	 	PERSON
+John Smith               PERSON
 
-New York	 	GPE
+New York                 GPE
 
-2001	 	        DATE
+2001                     DATE
