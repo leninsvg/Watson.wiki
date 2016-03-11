@@ -1,3 +1,5 @@
+Watson proporciona servicios adaptables, interactivos y contextuales. Estos servicios proporcionan respuestas basándose  de la información que han adquirido con el tiempo.
+
 Trabajar con este equipo me estresa, su lentitud me transtorna
 
 curl -i -u "7bb46388-772f-4b88-ac1e-0d4a92166e5c":"1itNQovfvkCk" \
