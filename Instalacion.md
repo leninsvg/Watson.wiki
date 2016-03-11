@@ -4,7 +4,7 @@
 
 1. Una ves que ingresan al este catalogo escogen la herramienta que deseen y posteriormente creela. 
 
- Una vez que crea la herramienta les asignara su usuario y  paswaord.
+ Una vez que crea la herramienta les asignara su usuario y  pasword.
 
 1. Para localizar el usuario y pasword de los servicios que hayamos creados nos dirigimos al panel de control en donde están albergados los usuarios y paswords de cada servicio creado. 
 
