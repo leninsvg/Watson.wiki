@@ -8,6 +8,6 @@
 
 1. Para localizar el usuario y pasword de los servicios que hayamos creados nos dirigimos al panel de control en donde están albergados los usuarios y paswords de cada servicio creado. 
 
-https://console.ng.bluemix.net/?direct=classic/#/resources/orgGuid=a822728d-31f0-41bc-88aa-fda0e2bb67b2&spaceGuid=87b369bd-e406-4c98-b443-057d3907699e
+ https://console.ng.bluemix.net/?direct=classic/#/resources/orgGuid=a822728d-31f0-41bc-88aa-fda0e2bb67b2&spaceGuid=87b369bd-e406-4c98-b443-057d3907699e
 
 
