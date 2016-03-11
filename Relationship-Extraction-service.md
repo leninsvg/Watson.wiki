@@ -7,5 +7,7 @@ Esta Api permite extraer palabras claves de un texto. La principal información 
 **Salida**
 
 John Smith	 	PERSON
+
 New York	 	GPE
+
 2001	 	        DATE
