@@ -8,7 +8,7 @@ Watson actualmente tiene un conjunto de **15 servicios** en los cuales varia su 
 
 ## AlchemyAPY
 
-AlchemyAPI  utiliza  tecnología de procesamiento de lenguaje natural y algoritmos de aprendizaje automático para extraer  información sobre personas, lugares, empresas, temas, hechos, relaciones, autores y lenguas. Y en funcion de esto dar una respuesta.
+AlchemyAPI  utiliza  tecnología de procesamiento de lenguaje natural y algoritmos de aprendizaje automático para extraer  información de personas, lugares, empresas, temas, hechos, relaciones, autores y lenguas. Y en función de esto dar una respuesta.
 
 Esta API facilita el análisis de contenido en páginas web. Y permite analizar contenido Html, Url y texto.
 
