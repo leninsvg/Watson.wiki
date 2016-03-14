@@ -1,4 +1,15 @@
-Watson proporciona servicios adaptables, interactivos y contextuales. Estos servicios proporcionan respuestas basadas en la información que han adquirido con el tiempo.
+Que es Watson?
+
+Watson proporciona servicios adaptables, interactivos y contextuales. Estos servicios proporcionan respuestas basadas en la información que han adquirido con el tiempo. 
+
+Watson actualmente tiene un conjunto de 15 servicios en los cuales varia su función, uso y lenguaje soportado.
+
+Lenguajes soportados.
+
+Los Lenguajes soportados por Watson varían dependiendo del servicio. 
+Introducción de datos para análisis.
+Forma de consultar la data.
+Funcionalidades que brinda.
 
 Trabajar con este equipo me estresa, su lentitud me transtorna
 
