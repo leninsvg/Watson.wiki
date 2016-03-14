@@ -2,17 +2,21 @@
 
 Watson proporciona servicios adaptables, interactivos y contextuales. Estos servicios proporcionan respuestas basadas en la información que han adquirido con el tiempo. 
 
-Watson actualmente tiene un conjunto de **15 servicios** en los cuales varia su función, uso y lenguajes soportados.
+Watson actualmente tiene un conjunto de **15 servicios** en los cuales varia su función, uso y lenguajes soportados. Todos estos servicios son privados es decir tiene un costo el cual varia dependiendo del servicio, ademas para el uso de un servicio se necesita de un usuario y password que es generado al crear el servicio. 
+
+El valor monetario de los servicios de Watson varia en función del consumo. Esto quiere decir que cada ves que se use se paga por lo que se haya consumido de servicio y el pago es independiente por servicio. Ademas todos sus servicios son dependientes del Internet.
 
 # Servicios
 
 ## AlchemyAPY
 
-AlchemyAPI  utiliza  tecnología de procesamiento de lenguaje natural y algoritmos de aprendizaje automático para extraer  información de personas, lugares, empresas, temas, hechos, relaciones, autores y lenguas. Y en función de esto dar una respuesta.
+AlchemyAPI  utiliza  tecnología de procesamiento de lenguaje natural y algoritmos de aprendizaje automático para extraer  información de personas, lugares, empresas y otras entidades. 
 
-Esta API facilita el análisis de contenido en páginas web. Y permite analizar contenido Html, Url y texto.
+Esta api analiza el contenido de paginas web, texto  e imagenes.
 
 ### Lenguajes soportados
+
+**Lenguaje de Maquina**
 
  1. Python
  1. PHP 
@@ -24,6 +28,17 @@ Esta API facilita el análisis de contenido en páginas web. Y permite analizar 
  1. Perl 
  1. C# (.NET)
 
+**Lenguaje Naturales**
+
+ 1. English
+ 1. French
+ 1. German
+ 1. Italian
+ 1. Portuguese
+ 1. Spanish
+ 1. Russian
+ 1. Arabic
+
 ### Ingreso de informacion
 
 Este servicio permite el acceso de información en tres formatos:
@@ -32,12 +47,70 @@ Este servicio permite el acceso de información en tres formatos:
  1. Url
  1. texto
 
-Lenguajes soportados.
+### Forma de uso
+
+**Requisitos**
+
+Para su uso es necesario crear el servicio y adquirir el JDK en función del lenguaje a ser usado.
+
+**Obtención del servicio**
+
+https://console.ng.bluemix.net/catalog/
+
+**Obtención del SDK**
+
+http://www.alchemyapi.com/developers/sdks
+
+**Uso C#**
+
+ 1. Descargarnos el SDK
+ 1. El SDK que descarguemos tendra el api_key.txt. Copiamos nuestra key y la pegamos en este archivo.
+ 1. Compilamos el SDK y generamos la DLL
+ 1. Verificar la conexión a Internet
+
+Una vez que hayamos realizado esto ya podremos utilizar esta api. Para su uso es sencillo únicamente llamamos a los métodos e ingresamos datos.
+
+**Sitaxis**
+
+	using System;
+	using System.IO;
+	using AlchemyAPI;
 
 
-Introducción de datos para análisis.
-Forma de consultar la data.
-Funcionalidades que brinda.
+	public class TestApp
+	{
+		static public void Main ()
+		{
+			// Create an AlchemyAPI object.
+			AlchemyAPI.AlchemyAPI alchemyObj = new AlchemyAPI.AlchemyAPI();
+			// Load an API key from disk.
+			alchemyObj.LoadAPIKey("api_key.txt");
+			
+			xml = "Iniciando la Prueba";
+			Console.WriteLine(xml);
+			xml = alchemyObj.TextGetLanguage("Hola me llamo lenin");
+			Console.WriteLine(xml);
+			xml = alchemyObj.URLGetAuthor("https://github.com/Leningsv/Watson/wiki/AlchemyAPY");
+			Console.WriteLine(xml);
+			xml = alchemyObj.URLGetText("https://github.com/Leningsv/Watson/wiki/AlchemyAPY");
+			Console.WriteLine(xml);
+			xml = alchemyObj.URLGetTextSentiment("https://github.com/Leningsv/Watson/wiki/AlchemyAPY");
+			Console.WriteLine(xml);
+		}
+	 
+	}
+
+### Tipo de Resultado
+
+El resultado generado es en tres formatos: 
+
+ 1. XML
+ 1. JSON
+ 1. RDF	
+
+
+
+
 
 Trabajar con este equipo me estresa, su lentitud me transtorna
 
