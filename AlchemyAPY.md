@@ -2,7 +2,7 @@
 
 AlchemyAPI  utiliza  tecnología de procesamiento de lenguaje natural y algoritmos de aprendizaje automático para extraer  información sobre personas, lugares, empresas, temas, hechos, relaciones, autores y lenguas. Y en funcion de esto dar una respuesta.
 
-Esta API facilita el análisis de contenido en páginas web accesibles desde **Internet, publicado contenido HTML o texto**. 
+Esta API facilita el análisis de contenido en páginas web. Ademas permite analizar contenido Html, Url y texto.
 
 # Instalacion
 
