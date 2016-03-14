@@ -10,13 +10,13 @@ El valor monetario de los servicios de Watson varia en función del consumo. Est
 
  1. AlchemyAPY: Utiliza  tecnología de procesamiento de lenguaje natural y algoritmos de aprendizaje para extraer contenido de sobre personas, lugares, empresas, temas, hechos, autores y lenguas.
  1. Concept Expansion: correlaciona eufemismos y términos coloquiales con frases más conocidas. Ej Nueva York -> La gran Manzana
- 1. Concept Insights: 
- 1. Dialog
- 1. Document Conversion
- 1. Language Translation
- 1. Natural Language Classifier
- 1. Personality Insights
- 1. Question and Answer
+ 1. Concept Insights: Correlaciona palabras introducidas por el usuario con los conceptos de dichas palabras en base a la Wikipedia en inglés y  en función de esto sugiere resultados.
+ 1. Dialog: Proporciona diálogos virtuales con los usuarios por medio de los cuales genera fluidez de contenido.
+ 1. Document Conversion: Proporciona un convercion de HTML,Doc y Pdf a  txt, json y html.
+ 1. Language Translation: Permite identificar el idioma en el que se expresa el texto y, a continuación la convercion a otro idioma
+ 1. Natural Language Classifier: Permite clasificar una entrada de texto en función de una estructura de datos.
+ 1. Personality Insights: A partir de un texto determina la personalidad de una persona.
+ 1. Question and Answer:
  1. Relationship Extraction
  1. Retrieve and Rank
  1. Speech to Text
