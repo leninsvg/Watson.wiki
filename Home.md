@@ -8,10 +8,11 @@ El valor monetario de los servicios de Watson varia en función del consumo. Est
 
 # Servicios
 
- 1. AlchemyAPY
- 1. Concept Expansion
- 1. Concept Insights
+ 1. AlchemyAPY: Utiliza  tecnología de procesamiento de lenguaje natural y algoritmos de aprendizaje para extraer contenido de sobre personas, lugares, empresas, temas, hechos, autores y lenguas.
+ 1. Concept Expansion: correlaciona eufemismos y términos coloquiales con frases más conocidas. Ej Nueva York -> La gran Manzana
+ 1. Concept Insights: 
  1. Dialog
+ 1. Document Conversion
  1. Language Translation
  1. Natural Language Classifier
  1. Personality Insights
