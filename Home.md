@@ -53,11 +53,11 @@ Este servicio permite el acceso de información en tres formatos:
 
 Para su uso es necesario crear el servicio y adquirir el JDK en función del lenguaje a ser usado.
 
- **Obtención del servicio**
+ 1. **Obtención del servicio**
 
  https://console.ng.bluemix.net/catalog/
 
- **Obtención del SDK**
+ 1. **Obtención del SDK**
 
  http://www.alchemyapi.com/developers/sdks
 
