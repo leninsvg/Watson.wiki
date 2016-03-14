@@ -2,7 +2,7 @@
 
 Watson proporciona servicios adaptables, interactivos y contextuales. Estos servicios proporcionan respuestas basadas en la información que han adquirido con el tiempo. 
 
-Watson actualmente tiene un conjunto de **15 servicios** en los cuales varia su función, uso y lenguaje soportado.
+Watson actualmente tiene un conjunto de **15 servicios** en los cuales varia su función, uso y lenguajes soportados.
 
 # Servicios
 
@@ -12,7 +12,7 @@ AlchemyAPI  utiliza  tecnología de procesamiento de lenguaje natural y algoritm
 
 Esta API facilita el análisis de contenido en páginas web. Y permite analizar contenido Html, Url y texto.
 
-### Lenguaje soportado
+### Lenguajes soportados
 
  1. Python
  1. PHP 
@@ -24,10 +24,17 @@ Esta API facilita el análisis de contenido en páginas web. Y permite analizar 
  1. Perl 
  1. C# (.NET)
 
+### Ingreso de informacion
+
+Este servicio permite el acceso de información en tres formatos:
+
+ 1. Html
+ 1. Url
+ 1. texto
 
 Lenguajes soportados.
 
-Los Lenguajes soportados por Watson varían dependiendo del servicio. 
+
 Introducción de datos para análisis.
 Forma de consultar la data.
 Funcionalidades que brinda.
