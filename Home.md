@@ -16,13 +16,13 @@ El valor monetario de los servicios de Watson varia en función del consumo. Est
  1. Language Translation: Permite identificar el idioma en el que se expresa el texto y, a continuación la convercion a otro idioma
  1. Natural Language Classifier: Permite clasificar una entrada de texto en función de una estructura de datos.
  1. Personality Insights: A partir de un texto determina la personalidad de una persona.
- 1. Question and Answer:
- 1. Relationship Extraction
- 1. Retrieve and Rank
- 1. Speech to Text
- 1. Text to Speech
- 1. Tradeoff Analytics
- 1. Visual Recognition
+ 1. Question and Answer: Permite a las aplicaciones enviar preguntas y recibir respuestas.
+ 1. Relationship Extraction: A partir de una entrada de texto la analiza y extrae la información con mayor relevancia. (Personas, Lugares, etc). Su funcionamiento es parecido al de entity de ApiAlchemy.
+ 1. Retrieve and Rank:Este Permite encontrar la información más relevante para su consulta con datos almacenados en la nuve.
+ 1. Speech to Text:Convierte la voz humana en texto escrito.
+ 1. Text to Speech: A partir de texto genera salidas de audio sintetizadas completas con cadencia y entonación.
+ 1. Tradeoff Analytics: En función de varios datos ingresados facilitan la toma de decisiones. Por ejemplo en funcion de una base de datos de Celulares ayuda al usuario en función de criterios de búsqueda a tomar una decisión.
+ 1. Visual Recognition: Permite analizar el aspecto visual de las imágenes o fotogramas de vídeo para entender lo que está sucediendo. Analiza ensenas gráficas.
 
 ## AlchemyAPY
 
