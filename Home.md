@@ -63,10 +63,11 @@ Para su uso es necesario crear el servicio y adquirir el JDK en función del len
 
 **Uso C#**
 
+ 1. Verificar la conexión a Internet
  1. Descargarnos el SDK
  1. El SDK que descarguemos tendra el api_key.txt. Copiamos nuestra key y la pegamos en este archivo.
  1. Compilamos el SDK y generamos la DLL
- 1. Verificar la conexión a Internet
+ 1. Copitamos la DLL y api_key.txt en el proyecto a ser usado
 
 Una vez que hayamos realizado esto ya podremos utilizar esta api. Para su uso es sencillo únicamente llamamos a los métodos e ingresamos datos.
 
