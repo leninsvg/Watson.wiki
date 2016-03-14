@@ -72,10 +72,11 @@ Una vez que hayamos realizado esto ya podremos utilizar esta api. Para su uso es
 
 **Sitaxis**
 
+Para su uso es necesario importar la librería y crear un objeto de tipo librería, con esto ya se podrá hacer uso de los métodos de ApiAlchemi.
+
 	using System;
 	using System.IO;
 	using AlchemyAPI;
-
 
 	public class TestApp
 	{
@@ -107,10 +108,6 @@ El resultado generado es en tres formatos:
  1. XML
  1. JSON
  1. RDF	
-
-
-
-
 
 Trabajar con este equipo me estresa, su lentitud me transtorna
 
