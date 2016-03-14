@@ -8,6 +8,21 @@ El valor monetario de los servicios de Watson varia en función del consumo. Est
 
 # Servicios
 
+ **1. AlchemyAPY**
+ **1. Concept Expansion**
+ **1. Concept Insights**
+ **1. Dialog**
+ **1. Language Translation**
+ **1. Natural Language Classifier**
+ **1. Personality Insights**
+ **1. Question and Answer**
+ **1. Relationship Extraction**
+ **1. Retrieve and Rank**
+ **1. Speech to Text**
+ **1. Text to Speech**
+ **1. Tradeoff Analytics**
+ **1. Visual Recognition**
+
 ## AlchemyAPY
 
 AlchemyAPI  utiliza  tecnología de procesamiento de lenguaje natural y algoritmos de aprendizaje automático para extraer  información de personas, lugares, empresas y otras entidades. 
